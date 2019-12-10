@@ -19,3 +19,14 @@
 | `description`      | text                |          |
 | `created_at`       | datetime            | not null |
 | `updated_at`       | datetime            | not null |
+* `user_id` references users
+
+## `songs`
+| column name        | data type           | details  |
+| ------------------ |:-------------------:|----------|
+| `id`               | integer             | not null, primary key |
+| `user_id`          | integer             | not null, indexed |
+| `title`            | string              | not null, indexed, unique |
+| `description`      | text                |          |
+| `created_at`       | datetime            | not null |
+| `updated_at`       | datetime            | not null |
