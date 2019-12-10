@@ -27,7 +27,9 @@
 | `id`               | integer             | not null, primary key |
 | `playlist_id`      | integer             | not null, indexed, foreign key |
 | `user_id`          | integer             | not null, indexed, foreign key |
-| `title`            | string              | not null, indexed, unique |
-| `description`      | text                |          |
+| `name`             | string              | not null, indexed, unique |
+| `song_url`         | string              | not null |
 | `created_at`       | datetime            | not null |
 | `updated_at`       | datetime            | not null |
+* `user_id` references an artist(user)
+* `playlist_id` references playlist
