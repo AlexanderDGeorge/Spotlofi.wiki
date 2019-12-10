@@ -14,9 +14,9 @@
 | column name        | data type           | details  |
 | ------------------ |:-------------------:|----------|
 | `id`               | integer             | not null, primary key |
-| `user_id`          | integer             | not null, indexed |
+| `user_id`          | integer             | not null, indexed, foreign key |
 | `title`            | string              | not null, indexed, unique |
-| `description`      | text                |          |
+| `description`      | text                |  |
 | `created_at`       | datetime            | not null |
 | `updated_at`       | datetime            | not null |
 * `user_id` references users
@@ -25,7 +25,8 @@
 | column name        | data type           | details  |
 | ------------------ |:-------------------:|----------|
 | `id`               | integer             | not null, primary key |
-| `user_id`          | integer             | not null, indexed |
+| `playlist_id`      | integer             | not null, indexed, foreign key |
+| `user_id`          | integer             | not null, indexed, foreign key |
 | `title`            | string              | not null, indexed, unique |
 | `description`      | text                |          |
 | `created_at`       | datetime            | not null |
