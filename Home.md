@@ -4,7 +4,7 @@ Welcome to the Spotify wiki!
 
 
 * MVP list
-* Schema
+* [Schema](https://github.com/AlexanderDGeorge/Spotify/wiki/Schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
