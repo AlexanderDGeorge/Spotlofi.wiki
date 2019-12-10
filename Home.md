@@ -6,5 +6,5 @@ Welcome to the Spotify wiki!
 * [MVP List](https://github.com/AlexanderDGeorge/Spotify/wiki/MVP-List)
 * [Schema](https://github.com/AlexanderDGeorge/Spotify/wiki/Schema)
 * [Sample State](https://github.com/AlexanderDGeorge/Spotify/wiki/Sample-State)
-* Frontend routes and components
-* Backend routes
+* [Frontend Routes](https://github.com/AlexanderDGeorge/Spotify/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/AlexanderDGeorge/Spotify/wiki/Backend-Routes)
