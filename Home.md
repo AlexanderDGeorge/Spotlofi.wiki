@@ -3,7 +3,7 @@ Welcome to the Spotify wiki!
 # Spotify Design Documents
 
 
-* MVP list
+* [MVP List](https://github.com/AlexanderDGeorge/Spotify/wiki/MVP-List)
 * [Schema](https://github.com/AlexanderDGeorge/Spotify/wiki/Schema)
 * Sample State
 * Frontend routes and components
