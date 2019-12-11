@@ -19,17 +19,22 @@
 | `description`      | text                |  |
 | `created_at`       | datetime            | not null |
 | `updated_at`       | datetime            | not null |
-* `user_id` references users
 
 ## `songs`
 | column name        | data type           | details  |
 | ------------------ |:-------------------:|----------|
 | `id`               | integer             | not null, primary key |
 | `playlist_id`      | integer             | not null, indexed, foreign key |
-| `user_id`          | integer             | not null, indexed, foreign key |
-| `name`             | string              | not null, indexed |
+| `album_id`         | integer             | not null, indexed, foreign key |
 | `song_url`         | string              | not null |
 | `created_at`       | datetime            | not null |
 | `updated_at`       | datetime            | not null |
-* `user_id` references an artist(user)
-* `playlist_id` references playlist
+
+## `albums`
+| column name        | data type           | details  |
+| ------------------ |:-------------------:|----------|
+| `id`               | integer             | not null, primary key |
+| `artist_id`        | integer             | not null, indexed, foreign key |
+| `album_id`         | integer             | not null, indexed, foreign key |
+| `created_at`       | datetime            | not null |
+| `updated_at`       | datetime            | not null |
