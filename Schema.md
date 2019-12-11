@@ -15,7 +15,7 @@
 | ------------------ |:-------------------:|----------|
 | `id`               | integer             | not null, primary key |
 | `user_id`          | integer             | not null, indexed, foreign key |
-| `title`            | string              | not null, indexed, unique |
+| `title`            | string              | not null, indexed |
 | `description`      | text                |  |
 | `created_at`       | datetime            | not null |
 | `updated_at`       | datetime            | not null |
@@ -27,7 +27,7 @@
 | `id`               | integer             | not null, primary key |
 | `playlist_id`      | integer             | not null, indexed, foreign key |
 | `user_id`          | integer             | not null, indexed, foreign key |
-| `name`             | string              | not null, indexed, unique |
+| `name`             | string              | not null, indexed |
 | `song_url`         | string              | not null |
 | `created_at`       | datetime            | not null |
 | `updated_at`       | datetime            | not null |
