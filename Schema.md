@@ -24,7 +24,7 @@
 | column name        | data type           | details  |
 | ------------------ |:-------------------:|----------|
 | `id`               | integer             | not null, primary key |
-| `playlist_id`      | integer             | not null, indexed, foreign key |
+| `playlist_id`      | integer             |  |
 | `album_id`         | integer             | not null, indexed, foreign key |
 | `song_url`         | string              | not null |
 | `created_at`       | datetime            | not null |
