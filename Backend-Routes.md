@@ -17,9 +17,6 @@
 ### `songs`
 * `GET /api/songs` - song index for search
 * `GET /api/songs/:id` - return a song
-### `songs`
-* `GET /api/songs` - song index for search
-* `GET /api/songs/:id` - return a song
 ### `artists`
 * `GET /api/artists` - artist index for search
 * `GET /api/artists/:id` - return an artist
