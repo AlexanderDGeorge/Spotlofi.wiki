@@ -10,6 +10,13 @@
 | `created_at`       | datetime            | not null |
 | `updated_at`       | datetime            | not null |
 
+## `playlist_songs`
+| column name        | data type           | details  |
+| ------------------ |:-------------------:|----------|
+| `song_id`          | integer             | not null, foreign key |
+| `playlist_id`      | integer             | not null, foreign key |
+
+
 ## `playlists`
 | column name        | data type           | details  |
 | ------------------ |:-------------------:|----------|
@@ -24,7 +31,6 @@
 | column name        | data type           | details  |
 | ------------------ |:-------------------:|----------|
 | `id`               | integer             | not null, primary key |
-| `playlist_id`      | integer             |  |
 | `album_id`         | integer             | not null, indexed, foreign key |
 | `song_url`         | string              | not null |
 | `created_at`       | datetime            | not null |
@@ -35,7 +41,6 @@
 | ------------------ |:-------------------:|----------|
 | `id`               | integer             | not null, primary key |
 | `artist_id`        | integer             | not null, indexed, foreign key |
-| `album_id`         | integer             | not null, indexed, foreign key |
 | `created_at`       | datetime            | not null |
 | `updated_at`       | datetime            | not null |
 
