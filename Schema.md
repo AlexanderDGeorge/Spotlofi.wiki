@@ -10,9 +10,10 @@
 | `created_at`       | datetime            | not null |
 | `updated_at`       | datetime            | not null |
 
-## `playlist_songs`
+## `PlaylistSongs`
 | column name        | data type           | details  |
 | ------------------ |:-------------------:|----------|
+| `id`               | integer             | not null, primary key |
 | `song_id`          | integer             | not null, foreign key |
 | `playlist_id`      | integer             | not null, foreign key |
 
