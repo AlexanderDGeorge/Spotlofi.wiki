@@ -1,10 +1,10 @@
-Welcome to the Spotify wiki!
+Welcome to the Spotlofi wiki!
 
-# Spotify Design Documents
+# Spotlofi Design Documents
 
 
-* [Backend Routes](https://github.com/AlexanderDGeorge/Spotify/wiki/Backend-Routes)
-* [Frontend Routes](https://github.com/AlexanderDGeorge/Spotify/wiki/Frontend-Routes)
-* [MVP List](https://github.com/AlexanderDGeorge/Spotify/wiki/MVP-List)
-* [Sample State](https://github.com/AlexanderDGeorge/Spotify/wiki/Sample-State)
-* [Schema](https://github.com/AlexanderDGeorge/Spotify/wiki/Schema)
+* [Backend Routes](https://github.com/AlexanderDGeorge/Spotlofi/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/AlexanderDGeorge/Spotlofi/wiki/Frontend-Routes)
+* [MVP List](https://github.com/AlexanderDGeorge/Spotlofi/wiki/MVP-List)
+* [Sample State](https://github.com/AlexanderDGeorge/Spotlofi/wiki/Sample-State)
+* [Schema](https://github.com/AlexanderDGeorge/Spotlofi/wiki/Schema)
