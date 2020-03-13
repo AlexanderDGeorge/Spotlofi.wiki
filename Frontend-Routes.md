@@ -1,9 +1,9 @@
 ## Component Organization
 * Root
   * App
-    * NavBar (Home, Search, Library, Playlists)
-    * Main (Displays selected element of NavBar)
-    * Footer (Displays music player)
+    * Nav (Home, Search, Liked Songs, Playlists)
+    * Content (Displays selected element of NavBar)
+    * Player (Displays music player)
 
 ## App Routes
 ### Session
